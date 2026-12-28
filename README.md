@@ -1,6 +1,9 @@
 # Bedy Riot module
 ![GitHub package.json version (subfolder of monorepo)](https://img.shields.io/github/package-json/v/MBelangerB/RiotModule)
 
+# WARNING
+ANCIENNE VERSION - MAINTENANT ON UTILISE RIOT MODULE DE BEDY90
+
 A simple library to communicate with Riot's League of Legend API.
 
 ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/MBelangerB/RiotModule/dev)
